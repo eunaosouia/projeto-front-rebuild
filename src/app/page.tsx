@@ -15,12 +15,12 @@ export default function Home() {
 
 
     {/* Cards */}
-    <div className="mt-10 flex flex-col md:flex-row justify-center gap-[83px] relative">
+    <div className="mt-10 flex flex-col md:flex-row justify-center gap-[60px] relative">
 
-      {/* Plano PJ Plus (esquerda) */}
+      {/* Plano PJ Plus (esquerda) preço intermediario estratégia de marketing aplicada */}
       <div className="-mt-18 rounded-[32px] bg-green-300 h-[537px] pt-[70px]">
-        <p className="-mt-15 font-extralight font-[Poppins] text-black absolute top-0 left-12">Melhor custo benefício</p>
-        <div className="text-black rounded-[32px] h-[507px] bg-gray-100 shadow-xl p-6  z-10 -mt-6">
+        <p className="-mt-15 font-extralight font-[Poppins] text-white shadow-2xl absolute top-0 left-12">Melhor custo benefício</p>
+        <div className="text-black rounded-[32px] h-[507px] bg-gray-100 shadow-2xl p-6  z-10 -mt-6">
           <h3 className="text-[34px] font-medium">Plano PJ Plus</h3>
           <p className="line-through text-gray-400 text-sm">de R$320</p>
           <p className="text-[16px] font-normal">R$<span className="text-[42px] font-normal">249</span>MENSAL</p>
@@ -41,7 +41,7 @@ export default function Home() {
       </div>
 
       {/* Plano PJ (destaque central elevado) */}
-      <div className="text-black rounded-[32px] h-[507px] bg-gray-100 shadow-xl p-6 w-[278px] z-10 -mt-6">
+      <div className="text-black rounded-[32px] h-[520px] bg-gray-100 shadow-2xl p-6 w-[278px] z-10 -mt-10">
           <h3 className="text-[34px] font-medium">Plano PJ</h3>
           <p className="line-through text-gray-400 text-sm">de R$240</p>
           <p className="text-[16px] font-normal">R$<span className="text-[42px] font-normal">199</span>MENSAL</p>
@@ -62,7 +62,7 @@ export default function Home() {
       </div>
 
       {/* Plano PJ VIP (direita) */}
-      <div className="text-black rounded-[32px] h-[507px] bg-gray-100 shadow-xl p-6 w-[278px] z-10 -mt-6">
+      <div className="text-black rounded-[32px] h-[507px] bg-gray-100 shadow-2xl p-6 w-[278px] z-10 -mt-6">
         <h3 className="text-[34px] font-medium">Plano PJ</h3>
           <p className="line-through text-gray-400 text-sm">de R$R$500</p>
           <p className="text-[16px] font-normal">R$<span className="text-[42px] font-normal">329</span>MENSAL</p>
@@ -77,7 +77,7 @@ export default function Home() {
           <li className="flex flex-row gap-4 items-center text-[12px]"><img className="h-[20px] w-[20px]" src="/plusicon.png" alt="right emote" />Pagamentos de contas</li>
           <li className="flex flex-row gap-4 items-center text-[12px]"><img className="h-[20px] w-[20px]" src="/plusicon.png" alt="right emote" />Distribuição de lucros</li>
         </ul>
-        <button className="mt-6 w-full bg-blue-100 text-blue-600 py-2 rounded-[64px] hover:bg-blue-200">
+        <button className="mt-13 w-full bg-blue-100 text-blue-600 py-2 rounded-[64px] hover:bg-blue-200">
           Comece grátis
         </button>
       </div>
